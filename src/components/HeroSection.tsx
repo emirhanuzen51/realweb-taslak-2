@@ -174,6 +174,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
           </div>
         </Reveal>
 
+        {/* Mobil ve tablet için satır içi canlı vitrin */}
+        <Reveal variant="up" immediate delay={360} duration={820}>
+          <div className="mt-10 min-[1360px]:hidden">
+            <HeroShowcase lang={lang} onPreviewDesign={onPreviewDesign} variant="inline" />
+          </div>
+        </Reveal>
+
         {/* Option 2: Cinematic Fade-Edge Infinite Marquee Strip (Frameless Editorial) */}
         <Reveal variant="up" immediate delay={440} duration={850}>
           <div className="mt-14 pt-4">
